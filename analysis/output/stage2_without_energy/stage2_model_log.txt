@@ -1,0 +1,38 @@
+Stage 2 model log  (2026-11-10 19:00)
+Mode: WITHOUT energy adjustment (comparison only)
+
+Adjustment set in every survey-weighted Stage 2 model:  age + age_nl + bmi + bmi_nl + sex + race + educ
+  age_nl, bmi_nl = restricted cubic spline terms (Stage 1 knots); kcal_1000 = two-day mean energy intake / 1,000
+Exposures:              na_k_ratio_z, fibre_per1000_z, satfat_per1000_z, dash_score_z, alcohol, pa_meets, smoking
+Mutually adjusted:      na_k_ratio_z + fibre_per1000_z + satfat_per1000_z + alcohol + pa_meets + smoking
+Exploratory nutrients:  sodi_per1000_z, pota_per1000_z, magn_per1000_z, calc_per1000_z (one at a time), and sodi_per1000_z + pota_per1000_z together
+Matching propensity model: pd ~ age + age_nl + bmi + bmi_nl + sex + race + educ + log(WTDR2D); balance checked on age, BMI, sex, race/ethnicity, education; matched outcome model: pd ~ exposure
+Per-SD scaling (2017-2018 survey-weighted SD): na_k_ratio = 0.8801; fibre_per1000 = 3.805; satfat_per1000 = 3.578; dash_score = 1.375; sodi_per1000 = 419.4; pota_per1000 = 398.7; magn_per1000 = 50; calc_per1000 = 184.4
+
+Formulas fitted in the main analysis:
+   2017_2018 pd ~ na_k_ratio_z + age + age_nl + bmi + bmi_nl + sex + race + educ
+   2017_2018 pd ~ fibre_per1000_z + age + age_nl + bmi + bmi_nl + sex + race + educ
+   2017_2018 pd ~ satfat_per1000_z + age + age_nl + bmi + bmi_nl + sex + race + educ
+   2017_2018 pd ~ dash_score_z + age + age_nl + bmi + bmi_nl + sex + race + educ
+   2017_2018 pd ~ alcohol2 + age + age_nl + bmi + bmi_nl + sex + race + educ
+   2017_2018 pd ~ pa_meets + age + age_nl + bmi + bmi_nl + sex + race + educ
+   2017_2018 pd ~ smoking + age + age_nl + bmi + bmi_nl + sex + race + educ
+   2017_2018 pd ~ na_k_ratio_z + fibre_per1000_z + satfat_per1000_z + alcohol2 + pa_meets + smoking + age + age_nl + bmi + bmi_nl + sex + race + educ
+   2017_2018 pd ~ sodi_per1000_z + age + age_nl + bmi + bmi_nl + sex + race + educ
+   2017_2018 pd ~ pota_per1000_z + age + age_nl + bmi + bmi_nl + sex + race + educ
+   2017_2018 pd ~ magn_per1000_z + age + age_nl + bmi + bmi_nl + sex + race + educ
+   2017_2018 pd ~ calc_per1000_z + age + age_nl + bmi + bmi_nl + sex + race + educ
+   2017_2018 pd ~ sodi_per1000_z + pota_per1000_z + age + age_nl + bmi + bmi_nl + sex + race + educ
+   2021_2023 pd ~ na_k_ratio_z + age + age_nl + bmi + bmi_nl + sex + race + educ
+   2021_2023 pd ~ fibre_per1000_z + age + age_nl + bmi + bmi_nl + sex + race + educ
+   2021_2023 pd ~ satfat_per1000_z + age + age_nl + bmi + bmi_nl + sex + race + educ
+   2021_2023 pd ~ dash_score_z + age + age_nl + bmi + bmi_nl + sex + race + educ
+   2021_2023 pd ~ alcohol + age + age_nl + bmi + bmi_nl + sex + race + educ
+   2021_2023 pd ~ pa_meets + age + age_nl + bmi + bmi_nl + sex + race + educ
+   2021_2023 pd ~ smoking + age + age_nl + bmi + bmi_nl + sex + race + educ
+   2021_2023 pd ~ na_k_ratio_z + fibre_per1000_z + satfat_per1000_z + alcohol + pa_meets + smoking + age + age_nl + bmi + bmi_nl + sex + race + educ
+   2021_2023 pd ~ sodi_per1000_z + age + age_nl + bmi + bmi_nl + sex + race + educ
+   2021_2023 pd ~ pota_per1000_z + age + age_nl + bmi + bmi_nl + sex + race + educ
+   2021_2023 pd ~ magn_per1000_z + age + age_nl + bmi + bmi_nl + sex + race + educ
+   2021_2023 pd ~ calc_per1000_z + age + age_nl + bmi + bmi_nl + sex + race + educ
+   2021_2023 pd ~ sodi_per1000_z + pota_per1000_z + age + age_nl + bmi + bmi_nl + sex + race + educ

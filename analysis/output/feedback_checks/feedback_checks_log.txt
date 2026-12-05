@@ -1,0 +1,52 @@
+Checks for the nutritionist's review of 5 Nov 2026  (run 2026-11-10 19:00)
+All percentages and means are survey-weighted (WTDR2D, SDMVSTRA, SDMVPSU) unless labelled unweighted.
+
+C1  Hypertension prevalence in the analytic samples
+    2017_2018: weighted 48.105% (SE 1.22; 95% CI 45.5-50.7); unweighted 2002/3547 = 56.4%
+    2021_2023: weighted 48.086% (SE 1.22; 95% CI 45.5-50.7); unweighted 2046/3646 = 56.1%
+    Both round to 48.1% and 48.1%; the two cycles differ only at the second decimal (48.105 vs 48.086), so the
+    identical one-decimal value is a coincidence of two independent samples, not a coding artefact.
+
+C2  Top 20% of predicted risk: observed prevalence vs mean predicted risk (weighted)
+    2017_2018 Logistic regression (main)  n =  985  observed 0.8101 (rounds to 0.81)  predicted 0.8270 (0.83)  same as Stage 1 output: TRUE
+    2017_2018 EBM                         n =  994  observed 0.8451 (rounds to 0.85)  predicted 0.8301 (0.83)  same as Stage 1 output: TRUE
+    2017_2018 XGBoost                     n =  950  observed 0.8552 (rounds to 0.86)  predicted 0.8185 (0.82)  same as Stage 1 output: TRUE
+    2021_2023 Logistic regression (main)  n = 1097  observed 0.7846 (rounds to 0.78)  predicted 0.8285 (0.83)  same as Stage 1 output: TRUE
+    2021_2023 EBM                         n = 1030  observed 0.7992 (rounds to 0.80)  predicted 0.8265 (0.83)  same as Stage 1 output: TRUE
+    2021_2023 XGBoost                     n = 1016  observed 0.8092 (rounds to 0.81)  predicted 0.8156 (0.82)  same as Stage 1 output: TRUE
+    Main model, 2021-2023: observed 0.7846 -> 0.78 to two decimals (the draft's 0.79 is a rounding error);
+    the model overestimated risk in the top 20% by 0.044 (observed 0.78 vs predicted 0.83).
+
+C3  Missing poverty-income ratio
+    2017_2018 analytic sample: 370 of 3547 missing = 10.4% unweighted, 8.4% weighted (SE 1.1)
+              top 20%: 117 of 985 (11.9% unweighted, 9.8% weighted); positive deviants: 23 of 168 (13.7%, 7.2%)
+    2021_2023 analytic sample: 396 of 3646 missing = 10.9% unweighted, 11.4% weighted (SE 1.2)
+              top 20%: 137 of 1097 (12.5% unweighted, 13.1% weighted); positive deviants: 25 of 241 (10.4%, 11.7%)
+    The results file's 10.4% / 10.9% are unweighted; Table 1's 8.4% / 11.4% are weighted. Same participants.
+
+C4  Energy adjustment: 433 odds ratios compared (file C4_energy_adjustment_before_after.csv)
+    ratio of ORs (with / without energy): median 0.998, range 0.530-1.441
+    rows whose 95% CI changed between including and excluding 1: 9
+      2017_2018 | income-stratified | PIR<1.3 | exploratory sodium + potassium | sodi_per1000_z: 0.64 (0.38-1.06) -> 0.62 (0.40-0.98)
+      2017_2018 | income-stratified | PIR<1.3 | single exposure | dash_score_z: 1.39 (0.88-2.19) -> 1.91 (1.01-3.60)
+      2017_2018 | main | All | mutually adjusted | smokingCurrent: 2.79 (1.00-7.74) -> 2.74 (0.96-7.82)
+      2017_2018 | sensitivity: top 10% | All | exploratory single nutrient | pota_per1000_z: 1.53 (1.14-2.07) -> 1.42 (0.98-2.05)
+      2017_2018 | sensitivity: top 10% | All | exploratory sodium + potassium | pota_per1000_z: 1.54 (1.15-2.07) -> 1.40 (0.98-2.00)
+      2017_2018 | sensitivity: top 10% | All | single exposure | dash_score_z: 1.38 (1.06-1.79) -> 1.25 (0.90-1.73)
+      2021_2023 | main | All | single exposure | pa_meetsMeets 150 min/wk: 1.31 (1.00-1.72) -> 1.31 (1.00-1.70)
+      2021_2023 | sensitivity: 140/90 threshold | All | single exposure | alcoholHeavy: 0.49 (0.24-1.02) -> 0.42 (0.21-0.86)
+      2021_2023 | sensitivity: top 25% | All | mutually adjusted | smokingCurrent: 1.50 (1.00-2.27) -> 1.54 (1.01-2.35)
+
+C5  Objective 7 figures, top 20% of predicted risk (main logistic model)
+    2017_2018 Positive deviants     sodium +73% vs WHO limit; potassium 81% of target; fibre 48% of target; sat fat 2.0x DASH target; DASH-accordant 10.6%; on BP medication 0.0%; ever told 10.5%
+    2017_2018 Comparison            sodium +78% vs WHO limit; potassium 76% of target; fibre 49% of target; sat fat 2.0x DASH target; DASH-accordant 6.2%; on BP medication 76.0%; ever told 83.7%
+    2017_2018 Top 20%, both groups  sodium +77% vs WHO limit; potassium 77% of target; fibre 49% of target; sat fat 2.0x DASH target; DASH-accordant 7.0%; on BP medication 61.6%; ever told 69.8%
+    2021_2023 Positive deviants     sodium +63% vs WHO limit; potassium 77% of target; fibre 50% of target; sat fat 2.1x DASH target; DASH-accordant 6.3%; on BP medication 0.0%; ever told 5.8%
+    2021_2023 Comparison            sodium +55% vs WHO limit; potassium 72% of target; fibre 47% of target; sat fat 2.1x DASH target; DASH-accordant 5.7%; on BP medication 79.7%; ever told 83.2%
+    2021_2023 Top 20%, both groups  sodium +57% vs WHO limit; potassium 73% of target; fibre 48% of target; sat fat 2.1x DASH target; DASH-accordant 5.8%; on BP medication 62.5%; ever told 66.5%
+    2017_2018 positive deviants minus comparison: potassium +171 mg/day, sodium -100 mg/day, Na:K -0.20, fibre +0.1 g/day
+    2021_2023 positive deviants minus comparison: potassium +184 mg/day, sodium +162 mg/day, Na:K -0.12, fibre +1.4 g/day
+    Na:K OR per SD, 2017_2018, main (168/817): 0.82 (0.62-1.10)
+    Na:K OR per SD, 2017_2018, sensitivity: unaware comparison group (168/178): 0.89 (0.64-1.23)
+    Na:K OR per SD, 2021_2023, main (241/856): 0.83 (0.65-1.05)
+    Na:K OR per SD, 2021_2023, sensitivity: unaware comparison group (241/160): 0.64 (0.41-0.98)

@@ -1,0 +1,18 @@
+# raw NHANES files: download with data/download_nhanes.sh
+data/**/*.xpt
+# participant-level files and fitted models rebuilt by run_all.sh
+analysis/output/analytic_*.csv
+analysis/output/stage1_predictions.csv
+analysis/output/pred_lr.csv
+analysis/output/stage1_models.pkl
+analysis/output/stage1_xgb_shap_values_*.csv
+analysis/output/selftest/
+*.log
+# environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.DS_Store

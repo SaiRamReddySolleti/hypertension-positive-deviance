@@ -1,0 +1,14 @@
+{
+  "objective": "binary:logistic",
+  "eval_metric": "logloss",
+  "eta": 0.05,
+  "subsample": 0.8,
+  "colsample_bytree": 1.0,
+  "lambda": 1.0,
+  "tree_method": "hist",
+  "seed": 2026,
+  "nthread": 2,
+  "max_depth": 2,
+  "min_child_weight": 1.0,
+  "n_rounds": 129
+}

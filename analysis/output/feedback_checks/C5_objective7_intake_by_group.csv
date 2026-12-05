@@ -1,0 +1,67 @@
+"cycle","group","n","variable","label","estimate","se"
+"2017_2018","Positive deviants",168,"sodium_mg","Sodium, mg/day",3458.15106720864,211.926157728649
+"2017_2018","Positive deviants",168,"potassium_mg","Potassium, mg/day",2844.59798474355,176.732490275976
+"2017_2018","Positive deviants",168,"na_k_ratio","Na:K molar ratio",2.22633457462199,0.0967051632281712
+"2017_2018","Positive deviants",168,"fibre_g","Fibre, g/day",16.910732387705,0.868662229029718
+"2017_2018","Positive deviants",168,"fibre_pct_target","Fibre, % of sex-specific target (28 g women, 38 g men)",48.0647596426336,2.00939238955031
+"2017_2018","Positive deviants",168,"sfat_pctE","Saturated fat, % energy",12.2009706501684,0.289287268001209
+"2017_2018","Positive deviants",168,"dash_score","DASH score (0-9)",1.9235055959573,0.161908160395207
+"2017_2018","Positive deviants",168,"dash_accordant","DASH accordant (score >= 4.5), proportion",0.105741510064824,0.0405997062312564
+"2017_2018","Positive deviants",168,"kcal","Energy, kcal/day",2125.60571051998,139.760536275474
+"2017_2018","Positive deviants",168,"med","Taking BP medication, proportion",0,0
+"2017_2018","Positive deviants",168,"ever_told_hbp","Ever told of high BP, proportion",0.104671960956393,0.0396735377397008
+"2017_2018","Comparison",817,"sodium_mg","Sodium, mg/day",3558.24718194644,114.309332613268
+"2017_2018","Comparison",817,"potassium_mg","Potassium, mg/day",2673.72930978363,51.1508236152987
+"2017_2018","Comparison",817,"na_k_ratio","Na:K molar ratio",2.43027919838172,0.0811656348594177
+"2017_2018","Comparison",817,"fibre_g","Fibre, g/day",16.761117549966,0.555778663869081
+"2017_2018","Comparison",817,"fibre_pct_target","Fibre, % of sex-specific target (28 g women, 38 g men)",48.9834242011026,1.38600554344511
+"2017_2018","Comparison",817,"sfat_pctE","Saturated fat, % energy",12.0265163156057,0.198342914077605
+"2017_2018","Comparison",817,"dash_score","DASH score (0-9)",1.79084748666336,0.061978472132209
+"2017_2018","Comparison",817,"dash_accordant","DASH accordant (score >= 4.5), proportion",0.061776035189981,0.00768424748979139
+"2017_2018","Comparison",817,"kcal","Energy, kcal/day",2108.73223578896,44.4281980992852
+"2017_2018","Comparison",817,"med","Taking BP medication, proportion",0.759902339217283,0.022362839983565
+"2017_2018","Comparison",817,"ever_told_hbp","Ever told of high BP, proportion",0.837395808237988,0.0204587143930177
+"2017_2018","Top 20%, both groups",985,"sodium_mg","Sodium, mg/day",3539.24316572005,83.240902058225
+"2017_2018","Top 20%, both groups",985,"potassium_mg","Potassium, mg/day",2706.17004017587,50.5156806339333
+"2017_2018","Top 20%, both groups",985,"na_k_ratio","Na:K molar ratio",2.39155874505177,0.0657908156153648
+"2017_2018","Top 20%, both groups",985,"fibre_g","Fibre, g/day",16.78952307611,0.446281648293755
+"2017_2018","Top 20%, both groups",985,"fibre_pct_target","Fibre, % of sex-specific target (28 g women, 38 g men)",48.8090086783673,1.05845075106106
+"2017_2018","Top 20%, both groups",985,"sfat_pctE","Saturated fat, % energy",12.0596378110152,0.176471122594085
+"2017_2018","Top 20%, both groups",985,"dash_score","DASH score (0-9)",1.81603364766659,0.0646545397726851
+"2017_2018","Top 20%, both groups",985,"dash_accordant","DASH accordant (score >= 4.5), proportion",0.0701232182960482,0.0117474988547213
+"2017_2018","Top 20%, both groups",985,"kcal","Energy, kcal/day",2111.93579457267,39.3734560430838
+"2017_2018","Top 20%, both groups",985,"med","Taking BP medication, proportion",0.615629043267856,0.0227491252959238
+"2017_2018","Top 20%, both groups",985,"ever_told_hbp","Ever told of high BP, proportion",0.698282557741948,0.0255083764185696
+"2021_2023","Positive deviants",241,"sodium_mg","Sodium, mg/day",3261.07125599303,176.422033201225
+"2021_2023","Positive deviants",241,"potassium_mg","Potassium, mg/day",2695.00431334765,97.8658840302442
+"2021_2023","Positive deviants",241,"na_k_ratio","Na:K molar ratio",2.11225820635718,0.0608423066619617
+"2021_2023","Positive deviants",241,"fibre_g","Fibre, g/day",17.41088680077,0.654925163944381
+"2021_2023","Positive deviants",241,"fibre_pct_target","Fibre, % of sex-specific target (28 g women, 38 g men)",50.1883773323805,1.79721764547829
+"2021_2023","Positive deviants",241,"sfat_pctE","Saturated fat, % energy",12.4398177617077,0.179001936223943
+"2021_2023","Positive deviants",241,"dash_score","DASH score (0-9)",1.79328828191129,0.111152862586535
+"2021_2023","Positive deviants",241,"dash_accordant","DASH accordant (score >= 4.5), proportion",0.0631809434918678,0.0168230416531601
+"2021_2023","Positive deviants",241,"kcal","Energy, kcal/day",2090.44731788045,68.7160469785625
+"2021_2023","Positive deviants",241,"med","Taking BP medication, proportion",0,0
+"2021_2023","Positive deviants",241,"ever_told_hbp","Ever told of high BP, proportion",0.0582172597798064,0.0133464184034573
+"2021_2023","Comparison",856,"sodium_mg","Sodium, mg/day",3099.56725850057,39.0217805916564
+"2021_2023","Comparison",856,"potassium_mg","Potassium, mg/day",2510.65189110562,45.7179088801142
+"2021_2023","Comparison",856,"na_k_ratio","Na:K molar ratio",2.23724059300815,0.0325873982810615
+"2021_2023","Comparison",856,"fibre_g","Fibre, g/day",15.9615143254938,0.39677121027604
+"2021_2023","Comparison",856,"fibre_pct_target","Fibre, % of sex-specific target (28 g women, 38 g men)",47.0957636446523,1.09143675878447
+"2021_2023","Comparison",856,"sfat_pctE","Saturated fat, % energy",12.5747153373427,0.240952456496886
+"2021_2023","Comparison",856,"dash_score","DASH score (0-9)",1.74719018767747,0.0735304264328237
+"2021_2023","Comparison",856,"dash_accordant","DASH accordant (score >= 4.5), proportion",0.0572108931864316,0.011869084581549
+"2021_2023","Comparison",856,"kcal","Energy, kcal/day",2005.68441416951,27.5038454412609
+"2021_2023","Comparison",856,"med","Taking BP medication, proportion",0.797071271193135,0.0206883522400403
+"2021_2023","Comparison",856,"ever_told_hbp","Ever told of high BP, proportion",0.832195751673627,0.0186746841678841
+"2021_2023","Top 20%, both groups",1097,"sodium_mg","Sodium, mg/day",3134.36226471947,37.3501057969877
+"2021_2023","Top 20%, both groups",1097,"potassium_mg","Potassium, mg/day",2550.36944471404,39.3306196937726
+"2021_2023","Top 20%, both groups",1097,"na_k_ratio","Na:K molar ratio",2.21031393491737,0.0320572438708688
+"2021_2023","Top 20%, both groups",1097,"fibre_g","Fibre, g/day",16.2737723814784,0.327152351989318
+"2021_2023","Top 20%, both groups",1097,"fibre_pct_target","Fibre, % of sex-specific target (28 g women, 38 g men)",47.7620475395893,1.00364848564985
+"2021_2023","Top 20%, both groups",1097,"sfat_pctE","Saturated fat, % energy",12.5456525150225,0.188892202666165
+"2021_2023","Top 20%, both groups",1097,"dash_score","DASH score (0-9)",1.75712172807554,0.0609175751695205
+"2021_2023","Top 20%, both groups",1097,"dash_accordant","DASH accordant (score >= 4.5), proportion",0.0584971024489267,0.00934322197485635
+"2021_2023","Top 20%, both groups",1097,"kcal","Energy, kcal/day",2023.94604117284,23.4207873921075
+"2021_2023","Top 20%, both groups",1097,"med","Taking BP medication, proportion",0.625347349378966,0.0258145717644666
+"2021_2023","Top 20%, both groups",1097,"ever_told_hbp","Ever told of high BP, proportion",0.665447021878273,0.0239586962291967

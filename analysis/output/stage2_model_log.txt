@@ -1,0 +1,66 @@
+Stage 2 model log  (2026-11-10 19:00)
+Mode: main (energy-adjusted)
+
+Adjustment set in every survey-weighted Stage 2 model:  age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000
+  age_nl, bmi_nl = restricted cubic spline terms (Stage 1 knots); kcal_1000 = two-day mean energy intake / 1,000
+Exposures:              na_k_ratio_z, fibre_per1000_z, satfat_per1000_z, dash_score_z, alcohol, pa_meets, smoking
+Mutually adjusted:      na_k_ratio_z + fibre_per1000_z + satfat_per1000_z + alcohol + pa_meets + smoking
+Exploratory nutrients:  sodi_per1000_z, pota_per1000_z, magn_per1000_z, calc_per1000_z (one at a time), and sodi_per1000_z + pota_per1000_z together
+Matching propensity model: pd ~ age + age_nl + bmi + bmi_nl + sex + race + educ + log(WTDR2D); balance checked on age, BMI, sex, race/ethnicity, education, energy; matched outcome model: pd ~ exposure + kcal_1000
+Per-SD scaling (2017-2018 survey-weighted SD): na_k_ratio = 0.8801; fibre_per1000 = 3.805; satfat_per1000 = 3.578; dash_score = 1.375; sodi_per1000 = 419.4; pota_per1000 = 398.7; magn_per1000 = 50; calc_per1000 = 184.4
+
+Formulas fitted in the main analysis:
+   2017_2018 pd ~ na_k_ratio_z + age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000
+   2017_2018 pd ~ fibre_per1000_z + age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000
+   2017_2018 pd ~ satfat_per1000_z + age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000
+   2017_2018 pd ~ dash_score_z + age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000
+   2017_2018 pd ~ alcohol2 + age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000
+   2017_2018 pd ~ pa_meets + age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000
+   2017_2018 pd ~ smoking + age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000
+   2017_2018 pd ~ na_k_ratio_z + fibre_per1000_z + satfat_per1000_z + alcohol2 + pa_meets + smoking + age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000
+   2017_2018 pd ~ sodi_per1000_z + age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000
+   2017_2018 pd ~ pota_per1000_z + age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000
+   2017_2018 pd ~ magn_per1000_z + age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000
+   2017_2018 pd ~ calc_per1000_z + age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000
+   2017_2018 pd ~ sodi_per1000_z + pota_per1000_z + age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000
+   2021_2023 pd ~ na_k_ratio_z + age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000
+   2021_2023 pd ~ fibre_per1000_z + age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000
+   2021_2023 pd ~ satfat_per1000_z + age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000
+   2021_2023 pd ~ dash_score_z + age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000
+   2021_2023 pd ~ alcohol + age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000
+   2021_2023 pd ~ pa_meets + age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000
+   2021_2023 pd ~ smoking + age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000
+   2021_2023 pd ~ na_k_ratio_z + fibre_per1000_z + satfat_per1000_z + alcohol + pa_meets + smoking + age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000
+   2021_2023 pd ~ sodi_per1000_z + age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000
+   2021_2023 pd ~ pota_per1000_z + age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000
+   2021_2023 pd ~ magn_per1000_z + age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000
+   2021_2023 pd ~ calc_per1000_z + age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000
+   2021_2023 pd ~ sodi_per1000_z + pota_per1000_z + age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000
+
+Energy term (OR per 1,000 kcal/day) in each main-analysis model:
+  2017_2018  single exposure                  na_k                   OR 0.901 (0.471-1.727), p = 0.739
+  2017_2018  single exposure                  fibre                  OR 0.883 (0.475-1.642), p = 0.674
+  2017_2018  single exposure                  satfat                 OR 0.881 (0.442-1.758), p = 0.702
+  2017_2018  single exposure                  dash                   OR 0.920 (0.460-1.839), p = 0.801
+  2017_2018  single exposure                  alcohol                OR 0.924 (0.492-1.738), p = 0.794
+  2017_2018  single exposure                  pa                     OR 0.901 (0.477-1.702), p = 0.731
+  2017_2018  single exposure                  smoking                OR 0.925 (0.520-1.646), p = 0.777
+  2017_2018  mutually adjusted                all                    OR 0.891 (0.484-1.640), p = 0.692
+  2017_2018  exploratory single nutrient      sodium                 OR 0.880 (0.458-1.692), p = 0.683
+  2017_2018  exploratory single nutrient      potassium              OR 0.960 (0.512-1.801), p = 0.892
+  2017_2018  exploratory single nutrient      magnesium              OR 0.935 (0.493-1.774), p = 0.826
+  2017_2018  exploratory single nutrient      calcium                OR 0.887 (0.463-1.700), p = 0.701
+  2017_2018  exploratory sodium + potassium   sodium and potassium   OR 0.938 (0.494-1.781), p = 0.834
+  2021_2023  single exposure                  na_k                   OR 1.090 (0.820-1.449), p = 0.529
+  2021_2023  single exposure                  fibre                  OR 1.098 (0.822-1.468), p = 0.502
+  2021_2023  single exposure                  satfat                 OR 1.088 (0.823-1.440), p = 0.529
+  2021_2023  single exposure                  dash                   OR 1.085 (0.819-1.435), p = 0.546
+  2021_2023  single exposure                  alcohol                OR 1.115 (0.847-1.466), p = 0.412
+  2021_2023  single exposure                  pa                     OR 1.078 (0.817-1.421), p = 0.573
+  2021_2023  single exposure                  smoking                OR 1.082 (0.821-1.427), p = 0.551
+  2021_2023  mutually adjusted                all                    OR 1.132 (0.865-1.481), p = 0.341
+  2021_2023  exploratory single nutrient      sodium                 OR 1.070 (0.768-1.489), p = 0.670
+  2021_2023  exploratory single nutrient      potassium              OR 1.102 (0.821-1.480), p = 0.492
+  2021_2023  exploratory single nutrient      magnesium              OR 1.091 (0.827-1.439), p = 0.513
+  2021_2023  exploratory single nutrient      calcium                OR 1.089 (0.813-1.459), p = 0.544
+  2021_2023  exploratory sodium + potassium   sodium and potassium   OR 1.092 (0.787-1.514), p = 0.575

@@ -1,0 +1,41 @@
+"cycle","propensity_model","used_for_results","covariate","smd","n_pd","n_comparison"
+"2017_2018","age + age_nl + bmi + bmi_nl + sex + race + educ + log(WTDR2D)","yes","age",0.0516226376444954,166,331
+"2017_2018","age + age_nl + bmi + bmi_nl + sex + race + educ + log(WTDR2D)","yes","bmi",-0.0204329552443418,166,331
+"2017_2018","age + age_nl + bmi + bmi_nl + sex + race + educ + log(WTDR2D)","yes","sexFemale",-0.0475062461311554,166,331
+"2017_2018","age + age_nl + bmi + bmi_nl + sex + race + educ + log(WTDR2D)","yes","raceNH Black",-0.0214422307796881,166,331
+"2017_2018","age + age_nl + bmi + bmi_nl + sex + race + educ + log(WTDR2D)","yes","raceHispanic",-0.0630227623640908,166,331
+"2017_2018","age + age_nl + bmi + bmi_nl + sex + race + educ + log(WTDR2D)","yes","raceNH Asian/other",0.0472151911212309,166,331
+"2017_2018","age + age_nl + bmi + bmi_nl + sex + race + educ + log(WTDR2D)","yes","educSome college/AA",-0.0085601217071858,166,331
+"2017_2018","age + age_nl + bmi + bmi_nl + sex + race + educ + log(WTDR2D)","yes","educHS/GED",-0.0447999426780702,166,331
+"2017_2018","age + age_nl + bmi + bmi_nl + sex + race + educ + log(WTDR2D)","yes","educLess than HS",0.0350522375311329,166,331
+"2017_2018","age + age_nl + bmi + bmi_nl + sex + race + educ + log(WTDR2D)","yes","kcal_1000",-0.0784347441799588,166,331
+"2017_2018","age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000 + log(WTDR2D)","no (check)","age",-0.0816884925280275,164,328
+"2017_2018","age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000 + log(WTDR2D)","no (check)","bmi",0.0417715835160958,164,328
+"2017_2018","age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000 + log(WTDR2D)","no (check)","sexFemale",0.00661684503172468,164,328
+"2017_2018","age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000 + log(WTDR2D)","no (check)","raceNH Black",0.0395422675112278,164,328
+"2017_2018","age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000 + log(WTDR2D)","no (check)","raceHispanic",-1.98206821231818e-16,164,328
+"2017_2018","age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000 + log(WTDR2D)","no (check)","raceNH Asian/other",0.0590195713096179,164,328
+"2017_2018","age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000 + log(WTDR2D)","no (check)","educSome college/AA",-0.0438203708095317,164,328
+"2017_2018","age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000 + log(WTDR2D)","no (check)","educHS/GED",0.01477225963816,164,328
+"2017_2018","age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000 + log(WTDR2D)","no (check)","educLess than HS",-0.0176830815529948,164,328
+"2017_2018","age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000 + log(WTDR2D)","no (check)","kcal_1000",0.122847728200765,164,328
+"2021_2023","age + age_nl + bmi + bmi_nl + sex + race + educ + log(WTDR2D)","yes","age",-0.0117474937428462,241,482
+"2021_2023","age + age_nl + bmi + bmi_nl + sex + race + educ + log(WTDR2D)","yes","bmi",-0.0160738253426685,241,482
+"2021_2023","age + age_nl + bmi + bmi_nl + sex + race + educ + log(WTDR2D)","yes","sexFemale",0.0258476279461246,241,482
+"2021_2023","age + age_nl + bmi + bmi_nl + sex + race + educ + log(WTDR2D)","yes","raceNH Black",0.0199479817496311,241,482
+"2021_2023","age + age_nl + bmi + bmi_nl + sex + race + educ + log(WTDR2D)","yes","raceHispanic",-0.0068859231662264,241,482
+"2021_2023","age + age_nl + bmi + bmi_nl + sex + race + educ + log(WTDR2D)","yes","raceNH Asian/other",0.0193190297630128,241,482
+"2021_2023","age + age_nl + bmi + bmi_nl + sex + race + educ + log(WTDR2D)","yes","educSome college/AA",0.0134598943177097,241,482
+"2021_2023","age + age_nl + bmi + bmi_nl + sex + race + educ + log(WTDR2D)","yes","educHS/GED",-0.01041461820166,241,482
+"2021_2023","age + age_nl + bmi + bmi_nl + sex + race + educ + log(WTDR2D)","yes","educLess than HS",-0.0251010478608219,241,482
+"2021_2023","age + age_nl + bmi + bmi_nl + sex + race + educ + log(WTDR2D)","yes","kcal_1000",0.0894684566391025,241,482
+"2021_2023","age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000 + log(WTDR2D)","no (check)","age",-0.0121455818774182,241,482
+"2021_2023","age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000 + log(WTDR2D)","no (check)","bmi",0.0076218049870434,241,482
+"2021_2023","age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000 + log(WTDR2D)","no (check)","sexFemale",0.0431935949030951,241,482
+"2021_2023","age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000 + log(WTDR2D)","no (check)","raceNH Black",-0.00654125033361124,241,482
+"2021_2023","age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000 + log(WTDR2D)","no (check)","raceHispanic",0.0354284656675334,241,482
+"2021_2023","age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000 + log(WTDR2D)","no (check)","raceNH Asian/other",0.0128299976213411,241,482
+"2021_2023","age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000 + log(WTDR2D)","no (check)","educSome college/AA",-0.0133863790364728,241,482
+"2021_2023","age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000 + log(WTDR2D)","no (check)","educHS/GED",0.00523868399183992,241,482
+"2021_2023","age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000 + log(WTDR2D)","no (check)","educLess than HS",0,241,482
+"2021_2023","age + age_nl + bmi + bmi_nl + sex + race + educ + kcal_1000 + log(WTDR2D)","no (check)","kcal_1000",-0.029740232016678,241,482

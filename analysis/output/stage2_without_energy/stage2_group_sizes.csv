@@ -1,0 +1,18 @@
+"cycle","analysis","cutoff","n_pd","n_comparison"
+"2017_2018","main",0.757417632291868,168,817
+"2017_2018","sensitivity: unaware comparison group",0.757417632291868,168,178
+"2017_2018","sensitivity: 140/90 threshold",0.757417632291868,268,717
+"2017_2018","sensitivity: EBM top 20%",0.749400691319624,146,848
+"2017_2018","sensitivity: XGBoost top 20%",0.7447459,134,816
+"2017_2018","sensitivity: top 10%",0.819397345327536,90,496
+"2017_2018","sensitivity: top 25%",0.709435429566978,219,1009
+"2017_2018","matching (max abs SMD = 0.063; balance accepted)",NA,166,331
+"2021_2023","main",0.743451259988469,241,856
+"2021_2023","sensitivity: unaware comparison group",0.743451259988469,241,160
+"2021_2023","sensitivity: 140/90 threshold",0.743451259988469,341,756
+"2021_2023","sensitivity: EBM top 20%",0.746483801987964,216,814
+"2021_2023","sensitivity: XGBoost top 20%",0.7402182,205,811
+"2021_2023","sensitivity: top 10%",0.823509131194376,101,458
+"2021_2023","sensitivity: top 25%",0.702160744991425,309,1036
+"2021_2023","replication check: 2017-2018 cut-off",0.757417632291868,215,784
+"2021_2023","matching (max abs SMD = 0.026; balance accepted)",NA,241,482

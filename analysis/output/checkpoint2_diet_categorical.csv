@@ -1,0 +1,75 @@
+"cycle","variable","label","level","n","weighted_pct","se"
+"2017_2018","dash_accordant","DASH accordant (score >= 4.5)","0",3236,92.9074135964763,0.753152743589879
+"2017_2018","dash_accordant","DASH accordant (score >= 4.5)","1",311,7.09258640352346,0.753152743589879
+"2017_2018","alcohol","Alcohol category","Heavy",200,6.86372510757448,0.940757591157608
+"2017_2018","alcohol","Alcohol category","Moderate",2267,69.5630851836546,1.32614982987239
+"2017_2018","alcohol","Alcohol category","Non-drinker",1080,23.5731897087708,0.983587855932592
+"2017_2018","pa_meets","Meets 150 min/week MVPA","0",2329,59.0038503825229,1.71180072306747
+"2017_2018","pa_meets","Meets 150 min/week MVPA","1",1218,40.9961496174769,1.71180072306748
+"2017_2018","smoking","Smoking status","Current",628,16.1141720422302,1.48719039062867
+"2017_2018","smoking","Smoking status","Former",869,24.4301904756312,0.96928177988724
+"2017_2018","smoking","Smoking status","Never",2050,59.4556374821385,1.70251963450517
+"2017_2018","dash_sfat_pctE","DASH component points: sfat_pctE","0",1931,60.025092403669,1.73256558416404
+"2017_2018","dash_sfat_pctE","DASH component points: sfat_pctE","0.5",1462,37.030785725359,1.70855223497362
+"2017_2018","dash_sfat_pctE","DASH component points: sfat_pctE","1",154,2.94412187097191,0.339535175080899
+"2017_2018","dash_tfat_pctE","DASH component points: tfat_pctE","0",2511,72.4236156346851,1.63758219504112
+"2017_2018","dash_tfat_pctE","DASH component points: tfat_pctE","0.5",639,17.8162563838386,1.27213530532416
+"2017_2018","dash_tfat_pctE","DASH component points: tfat_pctE","1",397,9.76012798147609,0.768176656171783
+"2017_2018","dash_prot_pctE","DASH component points: prot_pctE","0",2226,62.6180214127815,1.74497785078005
+"2017_2018","dash_prot_pctE","DASH component points: prot_pctE","0.5",404,11.2074789887957,0.923624256927463
+"2017_2018","dash_prot_pctE","DASH component points: prot_pctE","1",917,26.1744995984228,1.32846947270865
+"2017_2018","dash_chol_per1000","DASH component points: chol_per1000","0",2289,63.223921594008,1.05414531923582
+"2017_2018","dash_chol_per1000","DASH component points: chol_per1000","0.5",787,24.6899173329907,1.1219763101122
+"2017_2018","dash_chol_per1000","DASH component points: chol_per1000","1",471,12.0861610730011,0.645384536159355
+"2017_2018","dash_fibe_per1000","DASH component points: fibe_per1000","0",2407,70.9922826818304,1.36089410634186
+"2017_2018","dash_fibe_per1000","DASH component points: fibe_per1000","0.5",847,22.7074368329962,1.27027395440981
+"2017_2018","dash_fibe_per1000","DASH component points: fibe_per1000","1",293,6.30028048517324,0.930601767656182
+"2017_2018","dash_magn_per1000","DASH component points: magn_per1000","0",2254,64.2296001698211,1.58117003778486
+"2017_2018","dash_magn_per1000","DASH component points: magn_per1000","0.5",1098,31.0868246164315,1.66369975912684
+"2017_2018","dash_magn_per1000","DASH component points: magn_per1000","1",195,4.68357521374738,0.739437859326323
+"2017_2018","dash_calc_per1000","DASH component points: calc_per1000","0",1534,39.1717067432934,1.33533227709915
+"2017_2018","dash_calc_per1000","DASH component points: calc_per1000","0.5",1328,39.7322242903424,1.42695776789694
+"2017_2018","dash_calc_per1000","DASH component points: calc_per1000","1",685,21.0960689663642,1.35175445236473
+"2017_2018","dash_pota_per1000","DASH component points: pota_per1000","0",2688,77.2717929608,1.57207621419875
+"2017_2018","dash_pota_per1000","DASH component points: pota_per1000","0.5",771,20.2597292882227,1.24453820405093
+"2017_2018","dash_pota_per1000","DASH component points: pota_per1000","1",88,2.46847775097708,0.582633193495526
+"2017_2018","dash_sodi_per1000","DASH component points: sodi_per1000","0",2944,84.6578655631801,1.01734143795831
+"2017_2018","dash_sodi_per1000","DASH component points: sodi_per1000","0.5",323,7.8349257331016,0.672601172738372
+"2017_2018","dash_sodi_per1000","DASH component points: sodi_per1000","1",280,7.50720870371809,0.803388804534468
+"2021_2023","dash_accordant","DASH accordant (score >= 4.5)","0",3360,93.4301304468966,0.750993205346038
+"2021_2023","dash_accordant","DASH accordant (score >= 4.5)","1",286,6.56986955310337,0.750993205346039
+"2021_2023","alcohol","Alcohol category","Heavy",303,8.25635096501562,0.770934654685118
+"2021_2023","alcohol","Alcohol category","Moderate",2431,70.1452799743142,1.01639061394014
+"2021_2023","alcohol","Alcohol category","Non-drinker",912,21.5983690606702,0.834967782374338
+"2021_2023","pa_meets","Meets 150 min/week MVPA","0",1681,44.003650565793,1.90951933163772
+"2021_2023","pa_meets","Meets 150 min/week MVPA","1",1965,55.9963494342069,1.90951933163772
+"2021_2023","smoking","Smoking status","Current",463,13.3257329604122,1.30832033397772
+"2021_2023","smoking","Smoking status","Former",1005,23.5228462250083,1.11432278948329
+"2021_2023","smoking","Smoking status","Never",2178,63.1514208145793,1.97953618243667
+"2021_2023","dash_sfat_pctE","DASH component points: sfat_pctE","0",2212,60.5052218870377,1.99218625966838
+"2021_2023","dash_sfat_pctE","DASH component points: sfat_pctE","0.5",1333,36.8126826457302,2.04180880875925
+"2021_2023","dash_sfat_pctE","DASH component points: sfat_pctE","1",101,2.68209546723207,0.414753457122392
+"2021_2023","dash_tfat_pctE","DASH component points: tfat_pctE","0",2869,78.5994896000634,1.17628717511411
+"2021_2023","dash_tfat_pctE","DASH component points: tfat_pctE","0.5",490,13.6862505759705,1.11938665829922
+"2021_2023","dash_tfat_pctE","DASH component points: tfat_pctE","1",287,7.71425982396596,0.522118389236165
+"2021_2023","dash_prot_pctE","DASH component points: prot_pctE","0",2420,65.2131771599706,1.4377775070018
+"2021_2023","dash_prot_pctE","DASH component points: prot_pctE","0.5",432,12.94885242808,0.849126388422791
+"2021_2023","dash_prot_pctE","DASH component points: prot_pctE","1",794,21.8379704119492,0.939658920929833
+"2021_2023","dash_chol_per1000","DASH component points: chol_per1000","0",2416,66.3663513293778,1.40953101839228
+"2021_2023","dash_chol_per1000","DASH component points: chol_per1000","0.5",770,20.9841679091768,1.29260996016644
+"2021_2023","dash_chol_per1000","DASH component points: chol_per1000","1",460,12.6494807614453,0.872371175792357
+"2021_2023","dash_fibe_per1000","DASH component points: fibe_per1000","0",2453,71.9597213301556,1.62310926796897
+"2021_2023","dash_fibe_per1000","DASH component points: fibe_per1000","0.5",942,22.4789476473149,1.21580603716979
+"2021_2023","dash_fibe_per1000","DASH component points: fibe_per1000","1",251,5.56133102252947,0.677943605582138
+"2021_2023","dash_magn_per1000","DASH component points: magn_per1000","0",2262,66.1128535745313,1.41115079325865
+"2021_2023","dash_magn_per1000","DASH component points: magn_per1000","0.5",1172,29.1198273015242,1.07419481477572
+"2021_2023","dash_magn_per1000","DASH component points: magn_per1000","1",212,4.76731912394447,0.52368506862336
+"2021_2023","dash_calc_per1000","DASH component points: calc_per1000","0",1610,44.9333346500979,1.66267173171301
+"2021_2023","dash_calc_per1000","DASH component points: calc_per1000","0.5",1381,39.1382410484087,1.56162821781342
+"2021_2023","dash_calc_per1000","DASH component points: calc_per1000","1",655,15.9284243014933,0.730556602815928
+"2021_2023","dash_pota_per1000","DASH component points: pota_per1000","0",2773,79.6761146099741,0.82080284662729
+"2021_2023","dash_pota_per1000","DASH component points: pota_per1000","0.5",782,18.740430139814,0.747492054952956
+"2021_2023","dash_pota_per1000","DASH component points: pota_per1000","1",91,1.58345525021184,0.248929124268775
+"2021_2023","dash_sodi_per1000","DASH component points: sodi_per1000","0",2852,79.9239016103341,0.837096792666769
+"2021_2023","dash_sodi_per1000","DASH component points: sodi_per1000","0.5",407,10.5750988587064,0.583752915187541
+"2021_2023","dash_sodi_per1000","DASH component points: sodi_per1000","1",387,9.5009995309593,0.689942180671297

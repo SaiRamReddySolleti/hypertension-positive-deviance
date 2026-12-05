@@ -1,0 +1,19 @@
+cycle,step,criterion,n_remaining
+2017_2018,0,All participants in DEMO,9254
+2017_2018,1,1. Aged 20 years or older,5569
+2017_2018,2,2. Interviewed and MEC-examined,5265
+2017_2018,3,3. Not pregnant,5210
+2017_2018,4,4. Valid oscillometric BP and known medication status,4516
+2017_2018,5,5. Reliable recalls on both days,3761
+2017_2018,6,6. Plausible two-day mean energy intake,3628
+2017_2018,7,7. BMI available,3614
+2017_2018,8,"8. Education, alcohol, physical activity and smoking available",3547
+2021_2023,0,All participants in DEMO,11933
+2021_2023,1,1. Aged 20 years or older,7809
+2021_2023,2,2. Interviewed and MEC-examined,6064
+2021_2023,3,3. Not pregnant,6023
+2021_2023,4,4. Valid oscillometric BP and known medication status,5817
+2021_2023,5,5. Reliable recalls on both days,4154
+2021_2023,6,6. Plausible two-day mean energy intake,4047
+2021_2023,7,7. BMI available,4013
+2021_2023,8,"8. Education, alcohol, physical activity and smoking available",3646

@@ -1,0 +1,7 @@
+"Cycle","Pair","Jaccard index, top 20%","Jaccard index, positive deviants"
+"2017–2018","Logistic regression vs EBM","0.71","0.64"
+"2017–2018","Logistic regression vs XGBoost","0.64","0.56"
+"2017–2018","EBM vs XGBoost","0.86","0.83"
+"2021–2023","Logistic regression vs EBM","0.72","0.66"
+"2021–2023","Logistic regression vs XGBoost","0.66","0.59"
+"2021–2023","EBM vs XGBoost","0.88","0.84"

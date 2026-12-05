@@ -1,0 +1,5 @@
+"Predictor","EBM term importance","XGBoost mean |SHAP|"
+"Age","0.94","0.95"
+"BMI","0.51","0.53"
+"Sex","0.25","0.25"
+"Race/ethnicity","0.20","0.13"

@@ -1,0 +1,7 @@
+"cycle","model","cutoff_svyquantile"
+"2017_2018","Logistic regression (main)",0.757417632291868
+"2017_2018","EBM",0.749400691319624
+"2017_2018","XGBoost",0.7447459
+"2021_2023","Logistic regression (main)",0.743451259988469
+"2021_2023","EBM",0.746483801987964
+"2021_2023","XGBoost",0.7402182

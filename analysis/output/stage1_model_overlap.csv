@@ -1,0 +1,13 @@
+cycle,set,pair,n_both,n_either,jaccard
+2017_2018,top 20%,Logistic regression (main) vs EBM,824,1155,0.7134199134199134
+2017_2018,positive deviants,Logistic regression (main) vs EBM,123,191,0.643979057591623
+2017_2018,top 20%,Logistic regression (main) vs XGBoost,753,1182,0.6370558375634517
+2017_2018,positive deviants,Logistic regression (main) vs XGBoost,108,194,0.5567010309278351
+2017_2018,top 20%,EBM vs XGBoost,900,1044,0.8620689655172413
+2017_2018,positive deviants,EBM vs XGBoost,127,153,0.8300653594771242
+2021_2023,top 20%,Logistic regression (main) vs EBM,887,1240,0.7153225806451613
+2021_2023,positive deviants,Logistic regression (main) vs EBM,181,276,0.6557971014492754
+2021_2023,top 20%,Logistic regression (main) vs XGBoost,838,1275,0.6572549019607843
+2021_2023,positive deviants,Logistic regression (main) vs XGBoost,165,281,0.5871886120996441
+2021_2023,top 20%,EBM vs XGBoost,959,1087,0.8822447102115916
+2021_2023,positive deviants,EBM vs XGBoost,192,229,0.8384279475982532
