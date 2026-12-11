@@ -34,5 +34,6 @@ for m in (pandas, numpy, scipy, sklearn, xgboost, interpret, matplotlib, pyreads
   step "09  Paper figures (written to ../figures)";           $PY 09_paper_figures.py
   step "10  Word file of tables and figures (../reports)";    $PY 10_export_word.py
   step "11  Checks requested in the nutrition review";        Rscript 11_feedback_checks.R
+  step "12  Further checks of the reference model";          $PY 12_model_checks.py
   step "ALL DONE"
 } 2>&1 | tee output/run_all.log

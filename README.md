@@ -55,6 +55,14 @@ selected overlapped with the logistic model's by a Jaccard index of only 0.56–
 AUROC disagree on *who* beat their risk, so the risk model is treated as a sensitivity analysis rather than
 a detail.
 
+**The model's probability needs its reference class.** About half of the adults labelled hypertensive were
+treated, so the model estimates the chance of *having or being treated for* hypertension. In untreated
+2021–2023 adults never told of high blood pressure it overestimated the chance of elevated blood pressure
+(observed/expected 0.71); a model fitted in that group ranked equally well and was calibrated (O/E 1.06).
+In decision-curve analysis the main model beat flagging everyone or no one at every threshold from 0.10 to
+0.80. No model separated positive deviants from their hypertensive peers well (AUROC 0.53–0.61 within the
+high-risk group). These checks are in `analysis/12_model_checks.py`.
+
 **Diet did not explain staying normotensive.**
 
 ![Odds ratios](figures/Figure4_positive_deviance_odds_ratios.png)
@@ -78,8 +86,8 @@ detectable with 80% power), unadjusted p-values across many estimates, and instr
 ## Repository layout
 
 ```
-├── analysis/            11 scripts + run_all.sh (Python and R), see analysis/README.md
-│   └── output/          every result table (CSV) and paper_tables/ (Tables 1–7, S1–S7)
+├── analysis/            12 scripts + run_all.sh (Python and R), see analysis/README.md
+│   └── output/          every result table (CSV), paper_tables/ (Tables 1–7, S1–S7) and model_checks/
 ├── data/                download_nhanes.sh and a description of the 18 NHANES files
 ├── figures/             Figures 1–6 and S1–S2 at 300 dpi
 ├── reports/             Results_Tables_and_Figures.docx: every table and figure, captioned

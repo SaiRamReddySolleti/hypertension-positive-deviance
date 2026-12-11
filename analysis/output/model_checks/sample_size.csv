@@ -1,0 +1,2 @@
+parameters,prevalence_weighted,r2cs_max,r2cs_anticipated,n_shrinkage,n_optimism,n_intercept,n_required,n_development,events_development,events_per_parameter
+10,0.48105116707022455,0.7496405976398391,0.11244608964597587,749.2716852084146,246.2533054968727,383.60825670090827,750,3547,2002,200.2

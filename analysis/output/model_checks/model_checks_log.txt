@@ -1,0 +1,22 @@
+1. Sample size: prevalence 0.481, R2cs max 0.750, anticipated 0.112; required n = 750 (criteria 749 / 246 / 384); development n = 3547 with 2002 events (200 per parameter)
+2. AUROC 2021-2023, EBM - logistic: +0.004 (-0.001 to +0.008)
+2. AUROC 2021-2023, XGBoost - logistic: +0.002 (-0.004 to +0.007)
+3. Decision curve 2021-2023: model above flag-all and flag-none at every threshold 0.10-0.80: True; NB at 0.50 = 0.201 (0.174-0.226) vs flag-all -0.038; at the top-20% cut-off 0.743: 0.033 (-0.005 to 0.066), 20.1% flagged
+4. 2017_2018: treated 52.2% and told 64.1% of hypertensive adults; treated in top 20% 61.6%; screening target n = 2155 (65.7% weighted), elevated BP 26.3%; top 20% of them: n = 327, predicted 0.82, observed 43.7%
+4. 2021_2023: treated 52.6% and told 59.8% of hypertensive adults; treated in top 20% 62.5%; screening target n = 2220 (68.8% weighted), elevated BP 28.1%; top 20% of them: n = 383, predicted 0.82, observed 39.4%
+4. Screening target 2021-2023 (n = 2220, 28.1% elevated BP), Main logistic model (prevalence): mean predicted 0.396; AUROC 0.695 (0.660-0.728); slope 0.58 (0.46-0.71); O/E 0.71 (0.65-0.77); own top 20%: predicted 0.75, observed 45.3%
+4. Screening target 2021-2023 (n = 2220, 28.1% elevated BP), Screening-target model: mean predicted 0.265; AUROC 0.696 (0.665-0.728); slope 0.93 (0.73-1.16); O/E 1.06 (0.97-1.16); own top 20%: predicted 0.48, observed 44.5%
+5. Step-7 samples (3614 and 4013 adults): validation AUROC 0.785, slope 0.92
+6. AUROC_PD 2017_2018, Logistic regression (main): 0.53 (0.45-0.61)
+6. AUROC_PD 2017_2018, EBM: 0.59 (0.53-0.67)
+6. AUROC_PD 2017_2018, XGBoost: 0.61 (0.55-0.68)
+6. AUROC_PD 2021_2023, Logistic regression (main): 0.58 (0.54-0.61)
+6. AUROC_PD 2021_2023, EBM: 0.59 (0.55-0.63)
+6. AUROC_PD 2021_2023, XGBoost: 0.59 (0.55-0.64)
+7. 2017_2018 top 25%: expected 19.2%, observed 20.0% normotensive (n = 1228)
+7. 2017_2018 top 20%: expected 17.3%, observed 19.0% normotensive (n = 985)
+7. 2017_2018 top 10%: expected 13.1%, observed 17.1% normotensive (n = 586)
+7. 2021_2023 top 25%: expected 19.2%, observed 22.5% normotensive (n = 1345)
+7. 2021_2023 top 20%: expected 17.2%, observed 21.5% normotensive (n = 1097)
+7. 2021_2023 top 10%: expected 12.7%, observed 16.6% normotensive (n = 559)
+Done in 56s (500 design-based bootstrap replicates)

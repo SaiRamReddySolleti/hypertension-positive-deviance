@@ -32,6 +32,7 @@ the interpreter (`PYTHON=../.venv/bin/python bash run_all.sh`).
 | 9 | `09_paper_figures.py` | Study-design and participant-flow figures; all figures numbered at 300 dpi, written to `../figures` |
 | 10 | `10_export_word.py` | `../reports/Results_Tables_and_Figures.docx` with every table and figure, captioned |
 | 11 | `11_feedback_checks.R` | Checks requested in the study nutritionist's review: hypertension prevalence, observed vs predicted risk in the top 20%, missing income, energy adjustment before/after, the figures behind the dietary-benchmark interpretation (`output/feedback_checks/`) |
+| 12 | `12_model_checks.py` | Further checks of the reference model reported in the journal manuscript (`output/model_checks/`): sample size (Riley et al. 2020); paired AUROC differences, EBM and XGBoost minus the logistic model, in 2021–2023; decision-curve analysis; what the predicted probability means for untreated adults never told of high blood pressure, with a model fitted in that group; the main model on the step-7 samples; how well each model separates positive deviants within the high-risk group (AUROC<sub>PD</sub>); expected vs observed share of normotensive adults in the top 25%, 20% and 10% |
 
 `06_stage2_positive_deviance.R --selftest` reruns every Stage 2 code path on randomly permuted
 positive-deviant labels (results meaningless by design, written to `output/selftest/`), as a check
@@ -77,6 +78,14 @@ of the code that does not depend on the findings.
     2017–2018 analytic sample, energy-adjusted, one at a time and with sodium and potassium together;
     reported separately (Table 7) because of the small number of positive deviants and the number of
     comparisons. Not included in the matching or the income-interaction tests.
+13. **Screening target (`12_model_checks.py`).** Adults never told they had high blood pressure (BPQ020)
+    and not taking medication. In this group the outcome of Eq. (1) is elevated measured blood pressure
+    (130/80 mmHg). The screening-target model uses the main model's inputs and frozen spline knots, fitted
+    in the 2017–2018 screening target and applied unchanged to 2021–2023.
+14. **Decision curves and replicates (`12_model_checks.py`).** Adults are flagged when predicted risk is at
+    or above the threshold; the top-20% row uses the 2021–2023 cut-off rounded to 0.743. Confidence
+    intervals use 500 Rao–Wu replicates shared by every quantity, drawn from seed 2026 in the same order as
+    the original analysis (the 200 optimism-bootstrap draws first), so paired differences are paired.
 
 ## Outputs
 
