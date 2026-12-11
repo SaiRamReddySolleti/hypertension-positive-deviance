@@ -100,8 +100,6 @@ architectures; no conclusion changes.
 
 ## Team
 
-Course project for TECH 646 at Purdue University Northwest (Fall 2026), Group 1, supervised by Dr. Majidi:
-
 - Joshua Nathaniel Burgos
 - Tristan Lorenz Norwood
 - Rishita Priya Penumaka
