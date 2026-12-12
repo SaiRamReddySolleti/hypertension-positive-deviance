@@ -35,7 +35,7 @@ cross-validation and design-based confidence intervals, then applied unchanged t
 compares normotensive adults (positive deviants) with hypertensive adults on sodium-to-potassium ratio, fibre,
 saturated fat, DASH score, alcohol, leisure-time activity and smoking, adjusted for age, sex, race/ethnicity,
 BMI, education and total energy intake. The analysis is repeated by income (poverty-income ratio below and
-above 1.3) and in seven sensitivity analyses: a comparison group never told of high blood pressure, 1:2
+above 1.3) and in eight sensitivity analyses: a comparison group never told of high blood pressure, 1:2
 propensity-score matching, a 140/90 mmHg threshold, top 20% defined by the EBM and by XGBoost, top 10% and
 top 25%, and the 2017–2018 cut-off applied to 2021–2023.
 
@@ -91,6 +91,7 @@ detectable with 80% power), unadjusted p-values across many estimates, and instr
 ├── data/                download_nhanes.sh and a description of the 18 NHANES files
 ├── figures/             Figures 1–6 and S1–S2 at 300 dpi
 ├── reports/             Results_Tables_and_Figures.docx: every table and figure, captioned
+├── LICENSE              MIT License (code)
 └── requirements.txt
 ```
 
@@ -120,3 +121,9 @@ A study nutritionist specified the dietary exposures and reviewed the dietary fi
 All data are public-use files from the National Center for Health Statistics. NHANES protocols are approved
 by the NCHS Research Ethics Review Board and all participants gave written informed consent. This secondary
 analysis used only de-identified data and involved no contact with participants.
+
+## License
+
+The code in this repository is released under the MIT License (see `LICENSE`). The NHANES data are
+public-use files from the National Center for Health Statistics; they are not included here and are
+downloaded by `data/download_nhanes.sh`.
